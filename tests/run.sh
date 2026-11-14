@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Unit tests: no database, no network. Core's Demo class is read from
-# SHOPCLASS_CORE, or ../osclass.
+# SHOPCLASS_CORE, or ../shopclass.
 set -u
 cd "$(dirname "$0")/.."
 fail=0

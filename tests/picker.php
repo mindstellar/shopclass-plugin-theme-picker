@@ -11,12 +11,12 @@
 
 /**
  * URL building, escaping, and when the bar shows. Core's Demo class is loaded from
- * SHOPCLASS_CORE (or ../osclass) so "demo only" is checked against the real thing.
+ * SHOPCLASS_CORE (or ../shopclass) so "demo only" is checked against the real thing.
  */
 
 require __DIR__ . '/../src/Picker.php';
 
-$core = rtrim((string) (getenv('SHOPCLASS_CORE') ?: dirname(__DIR__) . '/../osclass'), '/');
+$core = rtrim((string) (getenv('SHOPCLASS_CORE') ?: dirname(__DIR__) . '/../shopclass'), '/');
 $demo = $core . '/oc-includes/classes/core/security/Demo.php';
 require_once is_file($demo) ? $demo : $core . '/oc-includes/osclass/classes/security/Demo.php';
 

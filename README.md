@@ -36,7 +36,7 @@ Start the site with `OSC_DEMO=1`. Nothing else is needed. On a site that is not 
 
 ## For developers
 
-Run the tests with `./tests/run.sh`. They need no network. Core is read from `../osclass`, or from `SHOPCLASS_CORE`.
+Run the tests with `./tests/run.sh`. They need no network. Core is read from `../shopclass`, or from `SHOPCLASS_CORE`.
 
 ## Support
 
